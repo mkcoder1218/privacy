@@ -4,8 +4,8 @@
   "description": "Privacy Policy for Red Sea mRKet, a B2C marketplace mobile application",
   "main": "index.html",
   "scripts": {
-    "dev": "serve",
-    "build": "echo 'No build step required'"
+    "dev": "node init && serve",
+    "build": "node init && echo 'No build step required'"
   },
   "keywords": [
     "privacy-policy",
